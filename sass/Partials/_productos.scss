@@ -1,0 +1,64 @@
+/* --- 4. Sección de Productos --- */
+.section-subtitle {
+    font-size: $font-regular;
+    font-weight: bold;
+    color: $accent-color;
+    margin-top: 25px;
+    margin-bottom: $margin-bottom;
+}
+
+
+.card {
+    float: left;
+    width: 48%; 
+    background-color: #F4F4F4;
+    border: 1px solid #DDDDDD;
+    padding: 25px;
+    min-height: 360px;
+    margin-right: 4%;
+    position: relative;
+}
+
+.card:last-child {
+    margin-right: 0;
+}
+
+.card-title {
+    font-size: $font-regular;
+    font-weight: bold;
+    font-style: italic;
+    color: $primary-color;
+    margin: 0 0 10px 0;
+}
+
+//110/480*100
+//15/480*100
+.img-product1 {
+    float: right;
+    width: 23%; //110px
+    height: auto;
+    margin-left: 3%; //15px
+    margin-bottom: 10px;
+}
+
+//180/480*100
+//15/480*100
+.img-product2 {
+    float: right;
+    width: 37%; //180px
+    height: auto;
+    margin-left: 3%; //15px
+    margin-bottom: 10px;
+}
+
+//25/480*100
+
+.more-info {
+    position: absolute;
+    bottom: 20px;
+    right: 5%; //25px
+    font-size: $font-small;
+    color: $accent-color;
+    text-decoration: none;
+    font-weight: bold;
+}
